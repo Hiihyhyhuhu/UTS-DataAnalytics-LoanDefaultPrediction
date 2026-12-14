@@ -1,0 +1,24 @@
+# Local Python environment and caches
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+
+# Jupyter temporary files
+.ipynb_checkpoints/
+
+# Generated charts, model artifacts, and submission exports
+/catboost_info/
+/saved_models_sec_e/
+/submissions_10_models/
+*.joblib
+*.pkl
+
+# Local secrets and editor/OS files
+.env
+.env.*
+!.env.example
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
